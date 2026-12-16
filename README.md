@@ -1,9 +1,11 @@
 <div align="center">
   <table>
     <tr>
-      <td width="230" align="center">
+      <td  align="center">
         <img src="https://raw.githubusercontent.com/kelerago/kelerago/main/assets/img/profile.jpeg" width="200" alt="Kevin Ramirez"/>
       </td>
+    </tr>
+    <tr>      
       <td align="center">
         <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&duration=3000&pause=1000&color=FF2D55&center=true&vCenter=true&width=600&height=100&lines=Hi%2C+I%27m+Kevin+Ramirez+%F0%9F%91%8B;Full+Stack+Developer;Agentic+Engineer" alt="Typing SVG"/>
       </td>
@@ -86,7 +88,7 @@ exit 0
 
 ### ⚙️ Backend Frameworks
 
-<img src="https://skillicons.dev/icons?i=nestjs,express,loopback,django,flask,fastapi,laravel,codeigniter&theme=dark" alt="Backend"/>
+<img src="https://skillicons.dev/icons?i=nestjs,express,django,flask,fastapi,laravel,codeigniter&theme=dark" alt="Backend"/>
 
 ### 🎨 Frontend Frameworks
 
@@ -98,28 +100,9 @@ exit 0
 
 ---
 
-## 📈 GitHub Analytics
-
-<img src="https://ghchart.rshah.org/FF6B35/kelerago" alt="Contribution Graph" width="100%"/>
-
-<table>
-  <tr>
-    <td>
-      <img src="https://github-readme-stats.vercel.app/api?username=kelerago&show_icons=true&hide_border=true&bg_color=0D1117&title_color=FF2D55&icon_color=FFB800&text_color=FFFFFF&include_all_commits=true&count_private=true" alt="GitHub Stats"/>
-    </td>
-    <td>
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kelerago&layout=compact&hide_border=true&bg_color=0D1117&title_color=FF2D55&text_color=FFFFFF" alt="Top Languages"/>
-    </td>
-  </tr>
-</table>
-
----
-
 ## 🌐 Connect with me
 
 <a href="https://kelerago.dev"><img src="https://img.shields.io/badge/%F0%9F%8C%90_Website-kelerago.dev-FF2D55?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"/></a>
-
-<img src="https://komarev.com/ghpvc/?username=kelerago&style=for-the-badge&color=FF2D55&label=PROFILE+VIEWS" alt="Profile Views"/>
 
 ```
   ╔═══════════════════════════════════════════════════╗
